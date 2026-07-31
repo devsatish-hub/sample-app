@@ -1,5 +1,10 @@
-function displayTasks() {
-  console.log("Task Tracker");
+function add(a, b) {
+  return a + b;
 }
 
-displayTasks();
+function substract(a, b) {
+  return a - b;
+}
+
+console.log(add(10, 20));
+console.log(substract(20, 10));
